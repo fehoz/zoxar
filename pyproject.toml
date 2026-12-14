@@ -1,0 +1,4 @@
+[project]
+name = "zoxar"
+version = "0.1.0"
+description = "zoxar: compact text utility for slug clean (python)"
